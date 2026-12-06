@@ -142,21 +142,6 @@ A freelance web development project delivering a website for a real business cli
 
 ---
 
-## GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=tech-tanush&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&count_private=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tech-tanush&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&langs_count=6" alt="Top languages" height="165" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=tech-tanush&theme=github-dark-blue&hide_border=true&background=0d1117" alt="GitHub streak" height="165" />
-
-</div>
-
----
-
 <a id="connect"></a>
 
 ## Connect
